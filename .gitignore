@@ -1,0 +1,19 @@
+# Airflow logs
+logs/
+
+# Environment variables
+.env
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environment
+.venv/
+venv/
+
+# IDE
+.vscode/
+
+# Database volumes
+postgres-db-volume/
